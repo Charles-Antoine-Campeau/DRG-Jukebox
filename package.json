@@ -1,0 +1,16 @@
+{
+  "name": "drg-jukebox",
+  "version": "0.0.0",
+  "description": "",
+  "license": "GPL-3.0-or-later",
+  "author": "Charles-Antoine Campeau",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "electron": "^44.7.0"
+  }
+}
