@@ -9,19 +9,43 @@ body {
     background-image: linear-gradient(to right, #13671a, #0e4716);
 }
 
-div.top_border {
+
+
+div{
+    font-family: "Home Video";
+    text-shadow: 0.1em  0 black, -0.1em 0 black, 0 0.1em black, 0 -0.1em black;
+}
+.top_border {
     background-color: #14a96a;
     width: 100vw;
-    height: 10vh; /*viewport height*/
+    height: 8vh; /*viewport height*/
     position: absolute;
     top: 0;
     left: 0;
 
-    font-family: "Home Video";
-    font-size: 4vw;
+    font-size: 2vw;
     justify-content: center;
     display: flex;
     align-items: center;
     color: white;
+    
+}
+
+.content {
+    position:absolute;
+    top: 10vh;
+    width: 100%;
+    left: 0;
+}
+
+.left_panel {
+    width: 40%;
+    float: left;
+}
+
+.right_panel {
+    width: 60%;
+}
+
     text-shadow: 0.1em  0 black, -0.1em 0 black, 0 0.1em black, 0 -0.1em black;
 }
