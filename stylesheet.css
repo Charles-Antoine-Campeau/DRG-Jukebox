@@ -43,9 +43,27 @@ div{
     float: left;
 }
 
+.genres_title {
+    margin: 5vh;
+    height: 5vw;
+
+    background-color: #14a96a;
+    display: flex;
+    align-items: center;
+}
+
 .right_panel {
     width: 60%;
 }
 
+p{
     text-shadow: 0.1em  0 black, -0.1em 0 black, 0 0.1em black, 0 -0.1em black;
 }
+.genres_text {
+    margin-left: 0.75vw;
+    color: #acc33e;
+    font-size: 4vw;
+
+
+}
+
