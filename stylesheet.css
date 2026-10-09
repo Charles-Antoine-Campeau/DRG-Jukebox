@@ -1,3 +1,27 @@
+@font-face {
+    font-family: "Home Video";
+    src: url("home-video/HomeVideo-Regular.ttf" ) format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
 body {
     background-image: linear-gradient(to right, #13671a, #0e4716);
+}
+
+div.top_border {
+    background-color: #14a96a;
+    width: 100vw;
+    height: 10vh; /*viewport height*/
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    font-family: "Home Video";
+    font-size: 4vw;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    color: white;
+    text-shadow: 0.1em  0 black, -0.1em 0 black, 0 0.1em black, 0 -0.1em black;
 }
