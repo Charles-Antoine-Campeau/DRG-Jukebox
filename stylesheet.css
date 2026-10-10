@@ -34,8 +34,8 @@ div{
 .content {
     position:absolute;
     top: 10vh;
-    width: 100%;
     left: 0;
+    width: 100%;
 }
 
 .left_panel {
@@ -60,11 +60,17 @@ div{
 }
 
 .right_panel {
-    width: 60%;
+    margin-top: 5vh;
+    width: 55%;
+    height: 80vh;
+    float: left;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 p{
-    text-shadow: 0.1em  0 black, -0.1em 0 black, 0 0.1em black, 0 -0.1em black;
+    text-shadow: 0.1em  0 black, -0.1em 0 black, 0 0.1em black, 0 -0.1em black, 0.1em 0.1em black, -0.1em -0.1em black, -0.1em 0.1em black, 0.1em -0.1em black;
 }
 
 #genres_text {
@@ -78,4 +84,11 @@ p{
     font-size: 3vw;
     margin: 2vh;
     line-height: 1.1;
+}
+
+#play {
+    color: #fe5d3e;
+    font-size: 12vw;
+    letter-spacing: 30px;
+    rotate: -5deg;
 }
