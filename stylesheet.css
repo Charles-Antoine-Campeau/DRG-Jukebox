@@ -7,66 +7,66 @@
 
 body {
     background-image: linear-gradient(to right, #13671a, #0e4716);
+    margin: 0;
 }
-
-
 
 div{
     font-family: "Home Video";
-    text-shadow: 0.1em  0 black, -0.1em 0 black, 0 0.1em black, 0 -0.1em black;
+    text-shadow: 0.1em  0 black, -0.1em 0 black, 0 0.1em black, 0 -0.1em black, 0.1em 0.1em black, -0.1em -0.1em black, -0.1em 0.1em black, 0.1em -0.1em black;
 }
-.top_border {
+
+.wrapper {
+    display: grid;
+    width: 100vw;
+    height: 100vh;
+    grid-template-rows: 10% 2% 70%;
+    grid-auto-columns: 30vw;
+    gap: 0;
+    justify-content: space-between;
+}
+
+.header {
     background-color: #14a96a;
     width: 100vw;
     height: 8vh; /*viewport height*/
-    position: absolute;
-    top: 0;
-    left: 0;
-
+    grid-row: 1;
     font-size: 2vw;
-    justify-content: center;
-    display: flex;
-    align-items: center;
     color: white;
-    
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-.content {
-    position:absolute;
-    top: 10vh;
-    left: 0;
-    width: 100%;
-}
-
-.left_panel {
-    width: 40%;
-    float: left;
+.left {
+    grid-row: 3;
+    grid-column: 1;
+    border: 2px solid rgb(233 171 88);
 }
 
 .genres_title {
-    margin: 5vh;
-    margin-bottom: 0;
-    height: 5vw;
+    margin-left: 4vw;
+    height: 10vh;
 
     background-color: #14a96a;
     display: flex;
     align-items: center;
 }
 .genres_list {
-    margin-left: 5vh;
-    margin-right: 5vh;
+    margin-left: 4vw;
     display: flex;
     background: linear-gradient(to bottom right, #c6a732 95%, transparent 5%);
 }
 
-.right_panel {
-    margin-top: 5vh;
-    width: 55%;
-    height: 80vh;
-    float: left;
+.right {
+    grid-row: 3;
+    grid-column: 2 / 4;
     display: flex;
-    align-items: center;
+    flex-direction: column;
     justify-content: center;
+    align-items: center;
+    margin-left: 4vw;
+
+    border: 2px solid rgb(233 171 88);
 }
 
 p{
@@ -87,8 +87,20 @@ p{
 }
 
 #play {
+    grid-row: 1;
     color: #fe5d3e;
     font-size: 12vw;
     letter-spacing: 30px;
-    rotate: -5deg;
+    rotate: 5deg;
+    border: 2px solid rgb(233 171 88);
+    margin: 0;
+}
+
+#credits{
+    grid-row: 2;
+    color: white;
+    font-size: 5vh;
+    border: 2px solid rgb(233 171 88);
+    margin: 0;
+    rotate: 5deg;
 }
