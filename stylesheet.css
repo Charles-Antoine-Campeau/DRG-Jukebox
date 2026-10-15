@@ -40,7 +40,6 @@ div{
 .left {
     grid-row: 3;
     grid-column: 1;
-    border: 2px solid rgb(233 171 88);
 }
 
 .genres_title {
@@ -64,9 +63,7 @@ div{
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    margin-left: 4vw;
-
-    border: 2px solid rgb(233 171 88);
+    margin-left: 4vw; 
 }
 
 p{
@@ -89,10 +86,9 @@ p{
 #play {
     grid-row: 1;
     color: #fe5d3e;
-    font-size: 12vw;
+    font-size: 15vw;
     letter-spacing: 30px;
     rotate: 5deg;
-    border: 2px solid rgb(233 171 88);
     margin: 0;
 }
 
@@ -100,7 +96,5 @@ p{
     grid-row: 2;
     color: white;
     font-size: 5vh;
-    border: 2px solid rgb(233 171 88);
-    margin: 0;
     rotate: 5deg;
 }
