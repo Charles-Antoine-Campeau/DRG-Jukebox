@@ -88,7 +88,6 @@ p{
     color: #fe5d3e;
     font-size: 15vw;
     letter-spacing: 30px;
-    rotate: 5deg;
     margin: 0;
 }
 
@@ -96,5 +95,4 @@ p{
     grid-row: 2;
     color: white;
     font-size: 5vh;
-    rotate: 5deg;
 }
