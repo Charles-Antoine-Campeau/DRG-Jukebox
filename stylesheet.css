@@ -8,12 +8,53 @@
 body {
     background-image: linear-gradient(to right, #13671a, #0e4716);
     margin: 0;
+    background-repeat: no-repeat;
+    background-size: auto;
+    background-position: left top;
 }
 
 div{
     font-family: "Home Video";
     text-shadow: 0.1em  0 black, -0.1em 0 black, 0 0.1em black, 0 -0.1em black, 0.1em 0.1em black, -0.1em -0.1em black, -0.1em 0.1em black, 0.1em -0.1em black;
 }
+
+.lootbugs {
+    position: absolute;
+    background-size: 12%;
+    width: 100%;
+    height: 100%;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-direction: linear;
+    animation-timing-function: linear;
+    
+}
+
+.leftLootbug1 {
+    background-image:url("lootbug\ \(no\ background\,\ 0.8\ transparent\).png");
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    animation-name: leftLootbug1;
+}
+
+.leftLootbug2 {
+    background-image:url("lootbug\ \(no\ background\,\ 0.8\ transparent\).png");
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    animation-name: leftLootbug2;
+}
+
+.leftLootbug3 {
+    background-image:url("lootbug\ \(no\ background\,\ 0.8\ transparent\).png");
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    animation-name: leftLootbug3;
+}
+
+.delay2 { animation-delay: 2s; }
+.delay4 { animation-delay: 4s; }
+.delay6 { animation-delay: 6s; }
+.delay8 { animation-delay: 8s; }
 
 .wrapper {
     display: grid;
@@ -96,3 +137,29 @@ p{
     color: white;
     font-size: 5vh;
 }
+
+@keyframes leftLootbug1 { 
+    from { background-position: 230% 170%; }/*point + 200%*/
+    to { background-position: 30% -30%; } /*MAIN point*/
+}
+
+@keyframes leftLootbug2 {
+    from { background-position: 150% 170%; } /*point+200%*/
+    to { background-position: -50% -30%; }/*MAIN point - 80%*/
+}
+
+@keyframes leftLootbug3 {
+    from { background-position: 70% 170%; }
+    to { background-position: -130% -30%; }
+}
+
+@keyframes leftLootbug4 {
+    from { background-position: 80% 120%; }
+    to { background-position: -50% -10%; }
+}
+
+@keyframes leftLootbug5 {
+    from { background-position: 80% 120%; }
+    to { background-position: -50% -10%; }
+}
+
