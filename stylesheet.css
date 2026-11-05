@@ -51,6 +51,27 @@ div{
     animation-name: leftLootbug3;
 }
 
+.rightLootbug1 {
+    background-image:url("lootbug\ \(no\ background\,\ 0.8\ transparent\).png");
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    animation-name: rightLootbug1;
+}
+
+.rightLootbug2 {
+    background-image:url("lootbug\ \(no\ background\,\ 0.8\ transparent\).png");
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    animation-name: rightLootbug2;
+}
+
+.rightLootbug3 {
+    background-image:url("lootbug\ \(no\ background\,\ 0.8\ transparent\).png");
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    animation-name: rightLootbug3;
+}
+
 .delay2 { animation-delay: 2s; }
 .delay4 { animation-delay: 4s; }
 .delay6 { animation-delay: 6s; }
@@ -139,27 +160,31 @@ p{
 }
 
 @keyframes leftLootbug1 { 
-    from { background-position: 230% 170%; }/*point + 200%*/
-    to { background-position: 30% -30%; } /*MAIN point*/
+    from { background-position: 230% 170%; }/* +200 */
+    to { background-position: 30% -30%; } /* MAIN point */
 }
 
 @keyframes leftLootbug2 {
-    from { background-position: 150% 170%; } /*point+200%*/
-    to { background-position: -50% -30%; }/*MAIN point - 80%*/
+    from { background-position: 150% 170%; } /* +200 */
+    to { background-position: -50% -30%; }/* MAIN point -80 */
 }
 
 @keyframes leftLootbug3 {
-    from { background-position: 70% 170%; }
-    to { background-position: -130% -30%; }
+    from { background-position: 70% 170%; } /* +200 */
+    to { background-position: -130% -30%; }/* MAIN point -160 */
 }
 
-@keyframes leftLootbug4 {
-    from { background-position: 80% 120%; }
-    to { background-position: -50% -10%; }
+@keyframes rightLootbug1 {
+    from { background-position: 10% 150%; }/* MAIN point */
+    to { background-position: 210% -50%; } /* +200 -200 */
 }
 
-@keyframes leftLootbug5 {
-    from { background-position: 80% 120%; }
-    to { background-position: -50% -10%; }
+@keyframes rightLootbug2 {
+    from { background-position: -70% 150%; }/* Main point -80 */
+    to { background-position: 130% -50%; }
 }
 
+@keyframes rightLootbug3 {
+    from { background-position: -150% 150%; }/* Main point -160 */
+    to { background-position: 50% -50%; }
+}
