@@ -1,4 +1,5 @@
 var rotatePositive = false;
+var playing = false;
 
 let rotation = setInterval(rotatePlayCredits, 750);
 
@@ -18,3 +19,27 @@ function rotatePlayCredits() {
 
     rotatePositive = !rotatePositive;
 }
+
+window.addEventListener("keydown", (e) => {
+    switch (e.code) {
+        case "Space":
+            if (!playing) {
+                var play = document.getElementById("play");
+                play.textContent = "STOP";
+                play.style.color = "#6ad04a";
+                playing = true;
+            } else {
+                var play = document.getElementById("play");
+                play.textContent = "PLAY";
+                play.style.color = "#fe5d3e";
+                playing = false;
+            }
+            break;
+
+        case "Escape":
+            break;
+
+        default:
+            break;
+    }
+})
