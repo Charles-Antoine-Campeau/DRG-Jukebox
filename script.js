@@ -20,6 +20,16 @@ function rotatePlayCredits() {
     rotatePositive = !rotatePositive;
 }
 
+function activateTimeBox() {
+    const timebox = document.getElementById("timeBox");
+    if (document.getElementById("time").checked) {
+        timebox.disabled = false;
+    }
+    else if (document.getElementById("complete").checked) {
+        timebox.disabled = true;
+    }
+}
+
 window.addEventListener("keydown", (e) => {
     switch (e.code) {
         case "Space":
@@ -36,7 +46,16 @@ window.addEventListener("keydown", (e) => {
             }
             break;
 
-        case "Escape":
+        case "KeyP":
+            const settings = document.getElementById("settings");
+            
+            if (settings.style.display == "none") {
+                settings.style.display = "block";
+            }
+            else {
+                settings.style.display = "none";
+            }
+
             break;
 
         default:

@@ -13,6 +13,14 @@ body {
     background-position: left top;
 }
 
+button {
+    font-family: "Home Video";
+}
+
+input {
+    font-family: "Home Video";
+}
+
 div{
     font-family: "Home Video";
     text-shadow: 0.1em  0 black, -0.1em 0 black, 0 0.1em black, 0 -0.1em black, 0.1em 0.1em black, -0.1em -0.1em black, -0.1em 0.1em black, 0.1em -0.1em black;
@@ -126,6 +134,31 @@ div{
     justify-content: center;
     align-items: center;
     margin-left: 4vw; 
+}
+
+.settings {
+    position: absolute;
+    inset-inline-start: 40px;
+    inset-block-start: 40px;
+    padding: 2%;
+    background-color: #1e3e07;
+    border-color: black;
+    border-style: solid;
+    border-width: 5px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.playstyle {
+    display: grid;
+    grid-template-columns: auto auto;
+    background-color: blue;
+}
+
+.playChoice {
+    margin: 15px;
 }
 
 p{

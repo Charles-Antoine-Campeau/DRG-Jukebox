@@ -68,6 +68,25 @@
                 <p id="play">PLAY</p>
                 <p id="credits">Just 2 credits!</p>
             </div>       
-        </div>      
+        </div>  
+        
+        <div id="settings" class="settings" style="display: none;">
+            <h1>Settings</h1>
+            <button>Set music folder</button>
+            <br>
+            <h2>play style:</h2>
+            <div>
+                <input type="radio" id="complete" name="playChoice" value="complete" checked onchange="activateTimeBox()">
+                <label for="complete">Complete song</label>
+            </div>
+            <div>
+                <input type="radio" id="time" name="playChoice" value="time" onchange="activateTimeBox()">
+                <label for="time">time</label>
+            </div>
+            <div>
+                <input type="number" id="timeBox" disabled >
+                <label for="timeBox">seconds</label>
+            </div>
+        </div>
      </body>
 </html>
