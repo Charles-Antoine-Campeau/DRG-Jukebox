@@ -5,6 +5,10 @@
         <script src="script.js"></script>
     </head>
      <body>
+        <audio id="musicPlayer">
+            <source id="musicPlayerSource" src="" type="audio/mpeg">
+        </audio>
+
         <div class="">
             <div class="lootbugs leftLootbug1"></div>
             <div class="lootbugs leftLootbug1 delay2"></div>
@@ -72,7 +76,7 @@
         
         <div id="settings" class="settings" style="display: none;">
             <h1>Settings</h1>
-            <button>Set music folder</button>
+            <input type="file" id="musicdir" accept=".mp3, .ogg, .wav" onchange="changeMusicList()" multiple >
             <br>
             <h2>play style:</h2>
             <div>
