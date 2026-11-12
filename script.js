@@ -1,5 +1,7 @@
 var rotatePositive = false;
 var playing = false;
+var numberOfSongs = 0;
+var playIndex = 0;
 
 let rotation = setInterval(rotatePlayCredits, 750);
 
@@ -30,18 +32,46 @@ function activateTimeBox() {
     }
 }
 
+function getMusic() {
+    /**
+     * whoever this guy is, he is a wizard
+     * https://stackoverflow.com/questions/43710173/upload-and-play-audio-file-js
+     */
+
+    var fileExplorer = document.getElementById("musicdir");
+    var musicPlayerSource = document.getElementById("musicPlayerSource");
+
+    musicPlayerSource.src = URL.createObjectURL(fileExplorer.files[playIndex]);
+}
+
+function changeMusicList() { 
+    numberOfSongs = document.getElementById("musicdir").files.length;
+    playIndex = Math.floor(Math.random() * numberOfSongs);
+}
+
 window.addEventListener("keydown", (e) => {
     switch (e.code) {
         case "Space":
+            var play = document.getElementById("play");
+            var musicPlayer = document.getElementById("musicPlayer");
+
             if (!playing) {
-                var play = document.getElementById("play");
                 play.textContent = "STOP";
                 play.style.color = "#6ad04a";
+                
+                if (numberOfSongs > 0) {
+                    getMusic();
+                    musicPlayer.load();
+                    musicPlayer.play();
+                }
+                
                 playing = true;
+
             } else {
-                var play = document.getElementById("play");
                 play.textContent = "PLAY";
                 play.style.color = "#fe5d3e";
+                musicPlayer.pause();
+                playIndex = Math.floor(Math.random() * numberOfSongs);
                 playing = false;
             }
             break;
