@@ -4,7 +4,8 @@ const createWindow = () => {
   const win = new BrowserWindow({
     show: false,
     width: 800,
-    height: 600
+    height: 600,
+    icon: "lootbug (no background).png"
   })
 
   win.maximize()
