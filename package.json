@@ -1,16 +1,37 @@
 {
   "name": "drg-jukebox",
-  "version": "0.0.0",
-  "description": "",
+  "version": "1.0.0",
+  "description": "GUI make to look like the display of the jukebox in DRG",
   "license": "GPL-3.0-or-later",
   "author": "Charles-Antoine Campeau",
   "type": "commonjs",
   "main": "main.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Charles-Antoine-Campeau/DRG-Jukebox"
+  },
   "scripts": {
-    "start": "electron .",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "electron-forge start",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "package": "electron-forge package",
+    "make": "electron-forge make"
   },
   "devDependencies": {
+    "@electron-forge/cli": "^8.0.1",
+    "@electron-forge/maker-deb": "^8.0.1",
+    "@electron-forge/maker-rpm": "^8.0.1",
+    "@electron-forge/maker-squirrel": "^8.0.1",
+    "@electron-forge/maker-zip": "^8.0.1",
+    "@electron-forge/plugin-auto-unpack-natives": "^8.0.1",
+    "@electron-forge/plugin-fuses": "^8.0.1",
+    "@electron/fuses": "^2.1.3",
     "electron": "^45.3.2"
+  },
+  "dependencies": {
+    "electron-squirrel-startup": "^1.0.1",
+    "update-electron-app": "^3.3.0"
+  },
+  "allowScripts": {
+    "electron-winstaller@5.4.4": true
   }
 }
